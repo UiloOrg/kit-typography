@@ -1,0 +1,14 @@
+{
+  "meta.title": "Typography",
+  "meta.description": "Consistent sizes, line heights, tones, and truncation for headings, body text, captions, and code.",
+  "props.as": "Semantic tag to render.",
+  "props.variant": "Size and line-height variant.",
+  "props.tone": "Text tone.",
+  "props.weight": "Font weight; derived from the variant by default.",
+  "props.truncate": "Truncate to a single line with an ellipsis.",
+  "props.clamp": "Maximum lines before truncating; 0 disables clamping.",
+  "props.align": "Text alignment.",
+  "slots.default": "Text content.",
+  "examples.BasicDemo": "Type scale",
+  "examples.FeaturesDemo": "Tone, weight, and truncation"
+}
