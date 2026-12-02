@@ -89,9 +89,10 @@ export interface Slots {
 </script>
 
 <script setup lang="ts">
+import { useComponentProps } from '@uilo/kit-config';
 import { computed } from 'vue';
 
-const props = withDefaults(defineProps<Props>(), {
+const rawProps = withDefaults(defineProps<Props>(), {
   as: 'p',
   variant: 'body',
   tone: 'primary',
@@ -99,6 +100,7 @@ const props = withDefaults(defineProps<Props>(), {
   clamp: 0,
   align: 'start',
 });
+const props = useComponentProps('UTypography', rawProps);
 defineSlots<Slots>();
 
 const clampStyle = computed(() => {

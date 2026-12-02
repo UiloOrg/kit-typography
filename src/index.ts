@@ -1,3 +1,5 @@
+import './components-default';
+
 export { default as UTypography } from './UTypography.vue';
 export type {
   Props as TypographyProps,
