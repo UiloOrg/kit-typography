@@ -16,7 +16,7 @@ import { UTypography } from '@uilo/kit-typography';
   display: flex;
   flex-direction: column;
   gap: var(--uilo-space-1);
-  width: 180px;
+  width: calc(180 * var(--uilo-unit));
   padding: var(--uilo-space-3);
   background: var(--uilo-color-bg-surface);
   border-radius: var(--uilo-radius-lg);
