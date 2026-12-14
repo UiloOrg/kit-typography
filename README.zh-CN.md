@@ -16,7 +16,7 @@
 - 分类：基础
 - 起始版本：0.2.0
 - 仓库：[UiloOrg/kit-typography](https://github.com/UiloOrg/kit-typography)
-- 文档：[uilo.dev/zh-CN/components/typography](https://uilo.dev/zh-CN/components/typography)
+- 文档：[uiloorg.github.io/kit/zh-CN/components/typography](https://uiloorg.github.io/kit/zh-CN/components/typography)
 
 ## 安装
 

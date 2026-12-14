@@ -13,10 +13,10 @@ English | [简体中文](https://github.com/UiloOrg/kit-typography/blob/main/REA
 
 Consistent sizes, line heights, tones, and truncation for headings, body text, captions, and code.
 
-- Category：Basic
-- Since：0.2.0
-- Repository：[UiloOrg/kit-typography](https://github.com/UiloOrg/kit-typography)
-- Documentation：[uilo.dev/components/typography](https://uilo.dev/components/typography)
+- Category: Basic
+- Since: 0.2.0
+- Repository: [UiloOrg/kit-typography](https://github.com/UiloOrg/kit-typography)
+- Documentation: [uiloorg.github.io/kit/components/typography](https://uiloorg.github.io/kit/components/typography)
 
 ## Install
 
