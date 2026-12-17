@@ -32,7 +32,7 @@ import { UTypography } from '@uilo/kit-typography';
 
 ## 示例
 
-### 基础用法
+### BasicDemo
 
 ```vue
 <script setup lang="ts">
