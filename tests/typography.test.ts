@@ -1,7 +1,7 @@
 import { mount } from '@vue/test-utils';
 import { describe, expect, it } from 'vitest';
 
-import UTypography from '../src/UTypography.vue';
+import { UTypography } from '../src';
 
 describe('UTypography', () => {
   it('默认渲染段落、正文变体与主要色调', () => {
