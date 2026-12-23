@@ -9,8 +9,6 @@
 
 [English](https://github.com/UiloOrg/kit-typography/blob/main/README.md) | 简体中文
 
-> 自动生成，请修改组件 `<script>` 块的 TSDoc、`src/i18n/*.json` 文案或 `package.json` 的 `uilo` 后运行 `pnpm docs:gen`。
-
 统一标题、正文、说明与代码的字号、行高、色调和截断，保持页面层级一致。
 
 - 分类：基础
