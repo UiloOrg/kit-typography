@@ -1,7 +1,7 @@
 {
   "name": "@uilo/kit-typography",
   "version": "1.0.0",
-  "description": "Uilo 排版组件",
+  "description": "Typography component for Uilo",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
